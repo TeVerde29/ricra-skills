@@ -8,10 +8,10 @@ Colección modular de **skills en español** para agentes de código e inteligen
 
 - [Resumen del Proyecto](#resumen-del-proyecto)
 - [Compatibilidad con Agentes](#compatibilidad-con-agentes)
-- [Catálogo de Skills (10)](#catálogo-de-skills-10)
+- [Catálogo de Skills (11)](#catálogo-de-skills-11)
   - [Diseño Visual](#diseño-visual)
   - [Flujo Git y Despliegue](#flujo-git-y-despliegue)
-  - [Auditoría y Documentación](#auditoría-y-documentación)
+  - [Auditoría, Documentación e Ingeniería Inversa](#auditoría-documentación-e-ingeniería-inversa)
   - [Gestión del Conocimiento y Obsidian ATLAS](#gestión-del-conocimiento-y-obsidian-atlas)
   - [Herramientas de Ecosistema y Productividad](#herramientas-de-ecosistema-y-productividad)
 - [Arquitectura y Funcionamiento](#arquitectura-y-funcionamiento)
@@ -52,7 +52,7 @@ Las skills de este repositorio son compatibles con cualquier entorno o agente qu
 
 ---
 
-## Catálogo de Skills (10)
+## Catálogo de Skills (11)
 
 ### Diseño Visual
 
@@ -67,12 +67,13 @@ Las skills de este repositorio son compatibles con cualquier entorno o agente qu
 | [`despliegue-seguro`](skills/despliegue-seguro/SKILL.md) | Protocolo de despliegue amplio: preparación de hooks pre-commit, barreras git, validaciones automáticas y commits estructurados. |
 | [`commit-rapido`](skills/commit-rapido/SKILL.md) | Commits ágiles del día a día: mensajes concisos en español con validación mínima de seguridad. |
 
-### Auditoría y Documentación
+### Auditoría, Documentación e Ingeniería Inversa
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
 | [`auditoria-codigo`](skills/auditoria-codigo/SKILL.md) | Auditoría estática de código de solo lectura: detección de código espagueti, deuda técnica y reporte detallado con `archivo:línea`. |
 | [`generador-readme`](skills/generador-readme/SKILL.md) | Generador completo y fáctico de archivos `README.md` basado en la inspección real del repositorio. |
+| [`reverse-engineer-anything`](skills/reverse-engineer-anything/SKILL.md) | Ingeniería inversa con REA para binarios nativos, apps Electron/JavaScript, ensamblados gestionados, firmware y comportamiento en tiempo de ejecución. |
 
 ### Gestión del Conocimiento y Obsidian ATLAS
 
@@ -118,17 +119,18 @@ ricra-skills/
 ├── .gitignore                     # Filtros para cachés, dependencias y credenciales locales
 ├── README.md                      # Documentación central del proyecto
 ├── opencode.json                  # Manifiesto de 5 servidores MCP para agentes
-└── skills/                        # 10 skills modulares
-    ├── atlas-mantenimiento/       # Mantenimiento, revisiones y auditorías de vault Obsidian
-    ├── atlas-plantillas/          # Plantillas, propiedades YAML y Bases para Obsidian ATLAS
-    ├── atlas-proyecto/            # Arquitectura y diseño de proyectos ATLAS en Obsidian
-    ├── auditoria-codigo/          # Auditoría estática y detección de malas prácticas
-    ├── buscar-habilidades/        # Instalador y descubridor de skills
-    ├── commit-rapido/             # Mensajes de commit concisos en español
+└── skills/                            # 11 skills modulares
+    ├── atlas-mantenimiento/           # Mantenimiento, revisiones y auditorías de vault Obsidian (+ references/)
+    ├── atlas-plantillas/              # Plantillas, propiedades YAML y Bases para Obsidian ATLAS (+ references/)
+    ├── atlas-proyecto/                # Arquitectura y diseño de proyectos ATLAS en Obsidian (+ references/)
+    ├── auditoria-codigo/              # Auditoría estática y detección de malas prácticas
+    ├── buscar-habilidades/            # Descubridor e instalador de skills vía CLI
+    ├── commit-rapido/                 # Mensajes de commit concisos en español
     ├── convertir-documentos-markdown/ # Conversor multiformato a Markdown
-    ├── design-ricra/              # Tokens y sistema de diseño Tea Green
-    ├── despliegue-seguro/         # Flujo de verificación previa y despliegue
-    └── generador-readme/          # Generador fáctico de documentación README
+    ├── design-ricra/                  # Tokens y sistema de diseño Tea Green
+    ├── despliegue-seguro/             # Flujo de verificación previa y despliegue
+    ├── generador-readme/              # Generador fáctico de documentación README
+    └── reverse-engineer-anything/     # Flujo de ingeniería inversa con REA (+ references/)
 ```
 
 ---
@@ -196,6 +198,13 @@ Copy-Item "ricra-skills\opencode.json" "$HOME\.config\opencode\opencode.json"
 #### Para Claude Desktop / Cursor / Antigravity
 Puedes trasladar los servidores declarados en `opencode.json` al archivo de configuración correspondiente (por ejemplo en Claude Desktop: `%APPDATA%\Claude\claude_desktop_config.json` en Windows o `~/Library/Application Support/Claude/claude_desktop_config.json` en macOS) mapeando las entradas bajo la clave `"mcpServers"`.
 
+#### Para `reverse-engineer-anything` (MCP de REA)
+La skill [`reverse-engineer-anything`](skills/reverse-engineer-anything/SKILL.md) proporciona las instrucciones de flujo de trabajo para **REA (Reverse Engineer Anything)**, pero requiere registrar su servidor MCP (`rea-agents`) en tu agente:
+
+```bash
+npx rea-agents setup
+```
+
 ---
 
 ## Seguridad y Auditoría de Secretos
@@ -213,4 +222,4 @@ El resultado debe ser estrictamente cero coincidencias reales (las únicas apari
 
 ## Licencia
 
-Distribuido para uso en desarrollo de agentes de software. Cada skill contiene instrucciones de acceso público para optimizar flujos de trabajo de ingeniería.
+No se ha incluido un archivo `LICENSE` en la raíz del repositorio. Si planeas distribuir o reutilizar estas skills públicamente, añade el archivo de licencia correspondiente.
