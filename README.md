@@ -226,4 +226,6 @@ El resultado debe ser estrictamente cero coincidencias reales (las únicas apari
 
 ## Licencia
 
-No se ha incluido un archivo `LICENSE` en la raíz del repositorio. Si planeas distribuir o reutilizar estas skills públicamente, añade el archivo de licencia correspondiente.
+Distribuido bajo la licencia **MIT** a nombre de **R I C R A**. Consulta el archivo [`LICENSE`](LICENSE) para más detalles.
+
+*(Nota: las skills de terceros incluidas en `skills/` —como `frontend-design`, `impeccable` y `reverse-engineer-anything`— conservan sus respectivas licencias originales cuando corresponda).*
