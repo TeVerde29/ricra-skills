@@ -1,6 +1,6 @@
 # ricra-skills
 
-Colección modular de **skills en español** para agentes de código e inteligencia artificial (OpenCode, Claude Code, Cursor, Windsurf, Antigravity, GitHub Copilot y compatibles) junto con configuración de servidores **MCP** (Model Context Protocol).
+Colección modular de **skills** para agentes de código e inteligencia artificial (OpenCode, Claude Code, Antigravity, GitHub Copilot y compatibles) junto con configuración de servidores **MCP**.
 
 ---
 
