@@ -8,11 +8,10 @@ Colección modular de **skills en español** para agentes de código e inteligen
 
 - [Resumen del Proyecto](#resumen-del-proyecto)
 - [Compatibilidad con Agentes](#compatibilidad-con-agentes)
-- [Catálogo de Skills (25)](#catálogo-de-skills-25)
-  - [Diseño Visual, UI/UX y Frontend](#diseño-visual-uiux-y-frontend)
-  - [Testing, QA y Calidad](#testing-qa-y-calidad)
-  - [Seguridad y Flujo Git](#seguridad-y-flujo-git)
-  - [Auditoría y Arquitectura](#auditoría-y-arquitectura)
+- [Catálogo de Skills (10)](#catálogo-de-skills-10)
+  - [Diseño Visual](#diseño-visual)
+  - [Flujo Git y Despliegue](#flujo-git-y-despliegue)
+  - [Auditoría y Documentación](#auditoría-y-documentación)
   - [Gestión del Conocimiento y Obsidian ATLAS](#gestión-del-conocimiento-y-obsidian-atlas)
   - [Herramientas de Ecosistema y Productividad](#herramientas-de-ecosistema-y-productividad)
 - [Arquitectura y Funcionamiento](#arquitectura-y-funcionamiento)
@@ -53,46 +52,26 @@ Las skills de este repositorio son compatibles con cualquier entorno o agente qu
 
 ---
 
-## Catálogo de Skills (25)
+## Catálogo de Skills (10)
 
-### Diseño Visual, UI/UX y Frontend
+### Diseño Visual
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
 | [`design-ricra`](skills/design-ricra/SKILL.md) | Sistema de diseño Tea Green: tipografía, paleta, temas claro/oscuro, tokens CSS y contraste. |
-| [`ui-ux-pro-max`](skills/ui-ux-pro-max/SKILL.md) | Inteligencia UI/UX integral: 50+ estilos visuales, 192 paletas razonadas, 74 parejas tipográficas, 119 reglas UX, presets GSAP y stacks soportados. |
-| [`diseno-apple`](skills/diseno-apple/SKILL.md) | Principios de diseño visual y motion físico estilo Apple: springs, sheets, translucidez y jerarquía. |
-| [`diseno-frontend`](skills/diseno-frontend/SKILL.md) | Dirección de arte intencional para interfaces web distintivas, evitando plantillas genéricas. |
-| [`mejorar-diseno-existente`](skills/mejorar-diseno-existente/SKILL.md) | Diagnóstico visual y elevación estética de sitios y aplicaciones en producción sin romper funcionalidad. |
-| [`desarrollador-angular`](skills/desarrollador-angular/SKILL.md) | Arquitectura y desarrollo moderno en Angular: Signals, componentes Standalone, formularios reactivos, SSR, accesibilidad ARIA y testing. |
 
-### Testing, QA y Calidad
+### Flujo Git y Despliegue
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
-| [`tdd`](skills/tdd/SKILL.md) | Desarrollo guiado por pruebas (ciclo Red-Green-Refactor) orientado a pruebas de comportamiento por interfaces públicas. |
-| [`pruebas-jest`](skills/pruebas-jest/SKILL.md) | Patrones, estructuras y estrategias de mocks para pruebas unitarias e integración en TypeScript/JavaScript con Jest. |
-| [`buenas-practicas-playwright`](skills/buenas-practicas-playwright/SKILL.md) | Pruebas E2E, componentes, accesibilidad y API con Playwright: Page Object Model (POM), manejo de tests inestables (*flaky*), autenticación y CI/CD. |
-| [`plan-pruebas-pymes`](skills/plan-pruebas-pymes/SKILL.md) | Elaboración pragmática de planes de pruebas para proyectos y pequeñas empresas: casos concretos respaldados por evidencias. |
-| [`verificacion-final`](skills/verificacion-final/SKILL.md) | Verificación obligatoria con ejecución de comandos y confirmación de evidencias antes de marcar tareas como completadas. |
-
-### Seguridad y Flujo Git
-
-| Skill | Descripción y Casos de Uso |
-|---|---|
-| [`seguridad-y-blindaje`](skills/seguridad-y-blindaje/SKILL.md) | Blindaje de código contra vulnerabilidades OWASP Top 10: sanitización de entradas, control de sesiones, autenticación y análisis de dependencias. |
 | [`despliegue-seguro`](skills/despliegue-seguro/SKILL.md) | Protocolo de despliegue amplio: preparación de hooks pre-commit, barreras git, validaciones automáticas y commits estructurados. |
 | [`commit-rapido`](skills/commit-rapido/SKILL.md) | Commits ágiles del día a día: mensajes concisos en español con validación mínima de seguridad. |
 
-### Auditoría y Arquitectura
+### Auditoría y Documentación
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
 | [`auditoria-codigo`](skills/auditoria-codigo/SKILL.md) | Auditoría estática de código de solo lectura: detección de código espagueti, deuda técnica y reporte detallado con `archivo:línea`. |
-| [`auditoria-sitio-web`](skills/auditoria-sitio-web/SKILL.md) | Auditoría de sitios web con CLI de `squirrelscan` (SEO, performance, seguridad, a11y, 260+ reglas) y ciclo iterativo de corrección. |
-| [`diagnosticar-errores`](skills/diagnosticar-errores/SKILL.md) | Bucle de diagnóstico para bugs complejos y regresiones de rendimiento, incluyendo sanitización de datos confidenciales. |
-| [`diseno-modulos`](skills/diseno-modulos/SKILL.md) | Vocabulario y técnicas para el diseño de módulos profundos: interfaces pequeñas, implementaciones ricas y alta testabilidad. |
-| [`generador-arquitectura`](skills/generador-arquitectura/SKILL.md) | Análisis del código fuente para generar documentación técnica, diagramas C4/UML y registros de decisiones arquitectónicas (ADRs). |
 | [`generador-readme`](skills/generador-readme/SKILL.md) | Generador completo y fáctico de archivos `README.md` basado en la inspección real del repositorio. |
 
 ### Gestión del Conocimiento y Obsidian ATLAS
@@ -139,32 +118,17 @@ ricra-skills/
 ├── .gitignore                     # Filtros para cachés, dependencias y credenciales locales
 ├── README.md                      # Documentación central del proyecto
 ├── opencode.json                  # Manifiesto de 5 servidores MCP para agentes
-└── skills/                        # 25 skills modulares
+└── skills/                        # 10 skills modulares
     ├── atlas-mantenimiento/       # Mantenimiento, revisiones y auditorías de vault Obsidian
     ├── atlas-plantillas/          # Plantillas, propiedades YAML y Bases para Obsidian ATLAS
     ├── atlas-proyecto/            # Arquitectura y diseño de proyectos ATLAS en Obsidian
     ├── auditoria-codigo/          # Auditoría estática y detección de malas prácticas
-    ├── auditoria-sitio-web/       # Auditoría integral web (assets, referencias y SKILL.md)
-    ├── buenas-practicas-playwright/ # Playwright (arquitectura, POM, auth, CI/CD)
     ├── buscar-habilidades/        # Instalador y descubridor de skills
     ├── commit-rapido/             # Mensajes de commit concisos en español
     ├── convertir-documentos-markdown/ # Conversor multiformato a Markdown
-    ├── desarrollador-angular/     # Guías completas Angular (Signals, Forms, SSR)
     ├── design-ricra/              # Tokens y sistema de diseño Tea Green
     ├── despliegue-seguro/         # Flujo de verificación previa y despliegue
-    ├── diagnosticar-errores/      # Bucle sistemático de resolución de bugs
-    ├── diseno-apple/              # Principios de interacción y diseño Apple
-    ├── diseno-frontend/           # Dirección de diseño web distintivo
-    ├── diseno-modulos/            # Principios de diseño de módulos profundos
-    ├── generador-arquitectura/    # Generación de planos C4 y arquitectura
-    ├── generador-readme/          # Generador fáctico de documentación README
-    ├── mejorar-diseno-existente/  # Técnicas de rediseño sin roturas
-    ├── plan-pruebas-pymes/        # Planes de prueba prácticos
-    ├── pruebas-jest/              # Testing con Jest y mocks limpios
-    ├── seguridad-y-blindaje/      # Hardening contra OWASP Top 10
-    ├── tdd/                       # Metodología Red-Green-Refactor
-    ├── ui-ux-pro-max/             # Base de datos y scripts de inteligencia UI/UX
-    └── verificacion-final/        # Protocolo de evidencias antes del cierre
+    └── generador-readme/          # Generador fáctico de documentación README
 ```
 
 ---
@@ -203,7 +167,7 @@ New-Item -ItemType Directory -Force -Path "$HOME\.agents\skills"
 Copy-Item -Recurse -Force "ricra-skills\skills\*" "$HOME\.agents\skills\"
 ```
 
-*(Si solo deseas algunas skills concretas, copia únicamente las carpetas deseadas, por ejemplo `tdd`, `seguridad-y-blindaje` o `generador-readme`).*
+*(Si solo deseas algunas skills concretas, copia únicamente las carpetas deseadas, por ejemplo `auditoria-codigo`, `design-ricra` o `generador-readme`).*
 
 ### 2. Instalación por Proyecto
 
@@ -212,8 +176,8 @@ Si deseas incluir las skills únicamente en un proyecto específico para que tod
 ```bash
 # Dentro de la raíz de tu proyecto
 mkdir -p .agents/skills
-cp -r /ruta/a/ricra-skills/skills/tdd .agents/skills/
-cp -r /ruta/a/ricra-skills/skills/verificacion-final .agents/skills/
+cp -r /ruta/a/ricra-skills/skills/auditoria-codigo .agents/skills/
+cp -r /ruta/a/ricra-skills/skills/generador-readme .agents/skills/
 ```
 
 ### 3. Configuración de Servidores MCP
