@@ -8,8 +8,8 @@ Colección modular de **skills en español** para agentes de código e inteligen
 
 - [Resumen del Proyecto](#resumen-del-proyecto)
 - [Compatibilidad con Agentes](#compatibilidad-con-agentes)
-- [Catálogo de Skills (11)](#catálogo-de-skills-11)
-  - [Diseño Visual](#diseño-visual)
+- [Catálogo de Skills (13)](#catálogo-de-skills-13)
+  - [Diseño Visual y UI/UX](#diseño-visual-y-uiux)
   - [Flujo Git y Despliegue](#flujo-git-y-despliegue)
   - [Auditoría, Documentación e Ingeniería Inversa](#auditoría-documentación-e-ingeniería-inversa)
   - [Gestión del Conocimiento y Obsidian ATLAS](#gestión-del-conocimiento-y-obsidian-atlas)
@@ -52,13 +52,15 @@ Las skills de este repositorio son compatibles con cualquier entorno o agente qu
 
 ---
 
-## Catálogo de Skills (11)
+## Catálogo de Skills (13)
 
-### Diseño Visual
+### Diseño Visual y UI/UX
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
 | [`design-ricra`](skills/design-ricra/SKILL.md) | Sistema de diseño Tea Green: tipografía, paleta, temas claro/oscuro, tokens CSS y contraste. |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Guía de diseño visual de Anthropic para crear interfaces distintivas e intencionales evitando estética genérica. |
+| [`impeccable`](skills/impeccable/SKILL.md) | Suite integral de diseño y refinamiento UI/UX (23 subcomandos: `init`, `shape`, `critique`, `audit`, `polish`, `bolder`, `quieter`, `typeset`, `animate`, etc.). |
 
 ### Flujo Git y Despliegue
 
@@ -79,9 +81,9 @@ Las skills de este repositorio son compatibles con cualquier entorno o agente qu
 
 | Skill | Descripción y Casos de Uso |
 |---|---|
-| [`atlas-proyecto`](skills/atlas-proyecto/SKILL.md) | Análisis y generación de arquitectura de proyectos en Obsidian según el sistema ATLAS (dimensionamiento, carpetas núcleo, módulos, propiedades específicas por disciplina y plan de arranque). |
-| [`atlas-plantillas`](skills/atlas-plantillas/SKILL.md) | Catálogo de piezas listas para copiar en Obsidian: plantillas de notas, bloques YAML, bases de datos (.base) y dashboards de proyecto. |
-| [`atlas-mantenimiento`](skills/atlas-mantenimiento/SKILL.md) | Mantenimiento operativo de vaults ATLAS: revisiones periódicas (diaria, semanal, mensual), procesamiento ordenado del Inbox, control de tareas/bloqueos y protocolos de cierre/auditoría. |
+| [`obsidian-proyecto`](skills/obsidian-proyecto/SKILL.md) | Análisis y generación de arquitectura de proyectos en Obsidian según el sistema ATLAS (dimensionamiento, carpetas núcleo, módulos, propiedades específicas por disciplina y plan de arranque). |
+| [`obsidian-plantillas`](skills/obsidian-plantillas/SKILL.md) | Catálogo de piezas listas para copiar en Obsidian: plantillas de notas, bloques YAML, bases de datos (.base) y dashboards de proyecto. |
+| [`obsidian-mantenimiento`](skills/obsidian-mantenimiento/SKILL.md) | Mantenimiento operativo de vaults ATLAS: revisiones periódicas (diaria, semanal, mensual), procesamiento ordenado del Inbox, control de tareas/bloqueos y protocolos de cierre/auditoría. |
 
 ### Herramientas de Ecosistema y Productividad
 
@@ -119,17 +121,19 @@ ricra-skills/
 ├── .gitignore                     # Filtros para cachés, dependencias y credenciales locales
 ├── README.md                      # Documentación central del proyecto
 ├── opencode.json                  # Manifiesto de 5 servidores MCP para agentes
-└── skills/                            # 11 skills modulares
-    ├── atlas-mantenimiento/           # Mantenimiento, revisiones y auditorías de vault Obsidian (+ references/)
-    ├── atlas-plantillas/              # Plantillas, propiedades YAML y Bases para Obsidian ATLAS (+ references/)
-    ├── atlas-proyecto/                # Arquitectura y diseño de proyectos ATLAS en Obsidian (+ references/)
+└── skills/                            # 13 skills modulares
+    ├── obsidian-mantenimiento/           # Mantenimiento, revisiones y auditorías de vault Obsidian (+ references/)
+    ├── obsidian-plantillas/              # Plantillas, propiedades YAML y Bases para Obsidian ATLAS (+ references/)
+    ├── obsidian-proyecto/                # Arquitectura y diseño de proyectos ATLAS en Obsidian (+ references/)
     ├── auditoria-codigo/              # Auditoría estática y detección de malas prácticas
     ├── buscar-habilidades/            # Descubridor e instalador de skills vía CLI
     ├── commit-rapido/                 # Mensajes de commit concisos en español
     ├── convertir-documentos-markdown/ # Conversor multiformato a Markdown
     ├── design-ricra/                  # Tokens y sistema de diseño Tea Green
     ├── despliegue-seguro/             # Flujo de verificación previa y despliegue
+    ├── frontend-design/               # Dirección de diseño visual de Anthropic
     ├── generador-readme/              # Generador fáctico de documentación README
+    ├── impeccable/                    # Suite de diseño UI/UX, auditoría y pulido (+ reference/, scripts/, agents/)
     └── reverse-engineer-anything/     # Flujo de ingeniería inversa con REA (+ references/)
 ```
 
